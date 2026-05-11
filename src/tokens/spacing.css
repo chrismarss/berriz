@@ -1,0 +1,49 @@
+/* ============================================================
+   Spacing, Radius, Typography, Shadow
+   (Figma: Spacing / Radius / font / Shadow 컬렉션)
+   ============================================================ */
+:root {
+  /* Spacing */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xxs: 2px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Typography — Font Family */
+  --font-family: "Pretendard", sans-serif;
+
+  /* Typography — Font Size */
+  --font-size-10: 0.625rem;
+  --font-size-12: 0.75rem;
+  --font-size-13: 0.8125rem;
+  --font-size-15: 0.9375rem;
+  --font-size-17: 1.0625rem;
+
+  /* Typography — Font Weight */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Typography — Line Height */
+  --line-height-14: 14px;
+  --line-height-16: 16px;
+  --line-height-18: 18px;
+  --line-height-58: 58px;
+
+  /* Shadow */
+  --shadow-small: 0 2px 4px 0 #0000000d;
+  --shadow-medium: 0 4px 12px 0 #00000014;
+  --shadow-large: 0 8px 24px 0 #0000001f;
+}

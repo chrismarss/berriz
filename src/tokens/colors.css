@@ -1,0 +1,158 @@
+/* ============================================================
+   Primitives — 팔레트 (Figma: 컬렉션 원시값)
+   이 파일은 Figma 변수에서 직접 추출됩니다.
+   변수명 규칙: Figma '/' → CSS '-'
+   ============================================================ */
+:root {
+  /* Primary (브랜드 그린) */
+  --color-primary-50: #e5fdf2;
+  --color-primary-100: #ccfae5;
+  --color-primary-200: #99f2ba;
+  --color-primary-300: #66e690;
+  --color-primary-400: #33d966;
+  --color-primary-500: #00cd3c;
+  --color-primary-600: #009930;
+  --color-primary-700: #007a26;
+  --color-primary-800: #005c1c;
+  --color-primary-900: #003d12;
+
+  /* Grey */
+  --color-grey-50: #f9f9f9;
+  --color-grey-100: #f2f2f2;
+  --color-grey-200: #dddddd;
+  --color-grey-300: #bbbbbb;
+  --color-grey-400: #999999;
+  --color-grey-500: #888888;
+  --color-grey-600: #666666;
+  --color-grey-700: #505050;
+  --color-grey-800: #333333;
+  --color-grey-900: #1a1a1a;
+
+  /* Red */
+  --color-red-50: #fff5f5;
+  --color-red-100: #ffeaeb;
+  --color-red-200: #ffd5d6;
+  --color-red-300: #ffbfc1;
+  --color-red-400: #ffa8ab;
+  --color-red-500: #ff9295;
+  --color-red-600: #d94c5e;
+  --color-red-700: #aa2535;
+  --color-red-800: #801020;
+  --color-red-900: #4d0008;
+
+  /* Green (세컨더리) */
+  --color-green-50: #f3f9e9;
+  --color-green-100: #e2efc7;
+  --color-green-200: #c4e090;
+  --color-green-300: #add464;
+  --color-green-400: #9cca42;
+  --color-green-500: #8ac121;
+  --color-green-600: #6e9a1a;
+  --color-green-700: #537414;
+  --color-green-800: #374d0d;
+  --color-green-900: #1c2707;
+
+  /* Blue */
+  --color-blue-50: #e6f7ff;
+  --color-blue-100: #ccf0ff;
+  --color-blue-200: #99e6f2;
+  --color-blue-300: #66c9e8;
+  --color-blue-400: #33b5e5;
+  --color-blue-500: #00a1f1;
+  --color-blue-600: #0078d7;
+  --color-blue-700: #0058b3;
+  --color-blue-800: #003a6b;
+  --color-blue-900: #001a33;
+
+  /* Yellow */
+  --color-yellow-50: #fff7d6;
+  --color-yellow-100: #ffe7b8;
+  --color-yellow-200: #fde9a8;
+  --color-yellow-300: #fbe88b;
+  --color-yellow-400: #f7d96b;
+  --color-yellow-500: #f2c94c;
+  --color-yellow-600: #d97700;
+  --color-yellow-700: #a65a00;
+  --color-yellow-800: #6b4a00;
+  --color-yellow-900: #3a2a00;
+
+  /* White (불투명도 포함) */
+  --color-white-100: #ffffff;
+  --color-white-90: #ffffffe5;
+  --color-white-80: #ffffffcc;
+  --color-white-70: #ffffffb2;
+  --color-white-60: #ffffff99;
+  --color-white-50: #ffffff80;
+  --color-white-40: #ffffff66;
+  --color-white-30: #ffffff4d;
+  --color-white-20: #ffffff33;
+  --color-white-10: #ffffff1a;
+
+  /* Black (불투명도 포함) */
+  --color-black-100: #000000;
+  --color-black-90: #000000e5;
+  --color-black-80: #000000cc;
+  --color-black-70: #000000b2;
+  --color-black-60: #00000099;
+  --color-black-50: #00000080;
+  --color-black-40: #00000066;
+  --color-black-30: #0000004d;
+  --color-black-20: #00000033;
+  --color-black-10: #0000001a;
+
+  /* General */
+  --color-general-900: #131927;
+}
+
+/* ============================================================
+   Semantics — 역할별 참조 (Figma Primitive → Semantic)
+   ============================================================ */
+:root {
+  /* Surface */
+  --color-surface-white: var(--color-white-100);
+  --color-surface-grey: var(--color-grey-100);
+  --color-surface-light-grey: var(--color-grey-50);
+  --color-surface-accent: var(--color-primary-500);
+  --color-surface-active: var(--color-primary-600);
+  --color-surface-pressed: var(--color-primary-700);
+  --color-surface-secondary: var(--color-green-500);
+  --color-surface-black: var(--color-black-100);
+
+  /* Text */
+  --color-text-primary-black: var(--color-black-100);
+  --color-text-primary-white: var(--color-white-100);
+  --color-text-grey: var(--color-grey-600);
+  --color-text-secondary-dark-grey: var(--color-grey-700);
+  --color-text-text-info: var(--color-blue-600);
+  --color-text-disabled: var(--color-grey-400);
+  --color-text-accent: var(--color-primary-500);
+  --color-text-light-grey: var(--color-grey-300);
+  --color-text-success: var(--color-primary-500);
+  --color-text-info: var(--color-blue-500);
+  --color-text-warning: var(--color-yellow-500);
+  --color-text-error: var(--color-red-500);
+  --color-text-secondary-white: var(--color-white-20);
+  --color-text-secondary: var(--color-green-500);
+
+  /* Icon */
+  --color-icon-white: var(--color-white-100);
+  --color-icon-black: var(--color-black-100);
+  --color-icon-accent: var(--color-primary-500);
+  --color-icon-grey: var(--color-grey-600);
+  --color-icon-light-grey: var(--color-grey-300);
+  --color-icon-success: var(--color-primary-500);
+  --color-icon-info: var(--color-blue-500);
+  --color-icon-warning: var(--color-yellow-500);
+  --color-icon-error: var(--color-red-500);
+  --color-icon-secondary: var(--color-green-500);
+  --color-icon-disabled: var(--color-grey-400);
+
+  /* Border */
+  --color-border-default: var(--color-grey-200);
+  --color-border-divider: var(--color-grey-100);
+  --color-border-accent: var(--color-primary-500);
+  --color-border-focused: var(--color-primary-800);
+  --color-border-secondary: var(--color-green-500);
+  --color-border-grey: var(--color-grey-600);
+  --color-border-disabled: var(--color-grey-400);
+}
